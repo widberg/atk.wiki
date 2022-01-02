@@ -93,3 +93,32 @@ BackToMenu
 EnableBloomEffect
 (Toggle, Value;)
 (En- or disable bloom)
+
+# Debug Tools
+
+The "debug tools" are a feature of several Asobo games in which you can enter d-pad/analog stick/arrow key cheat codes in various menus in order to activate either some commands or exclusive debug features. Normally they're activated using the `EnableDebugTools` command, but the command does nothing in WALL-E - in fact, an `edt` command is seen in user.tsc, with a comment following, saying `// a enlever lors des vrais masters` ("to be removed during the real masters"). atk's `enableDPadCheats()` feature restores this functionality. What follows is a listing of the WALL-E debug tools.
+
+## Main Menu
+- **Down, Right, Up, Left:** Runs the `DisplayFPS` command (performance statistics in the bottom-right)
+- **Down, Down, Up:** Enables the ability to skip all videos and skippable real-time cinematics
+- **Up, Left, Up, Right, Down:** Unlocks all chapters
+
+## Chapter Select
+- **Up, Left, Up, Right, Down:** Unlocks all chapters
+- **Right, Left, Left, Left, Left:** Unlocks the highlighted chapter and each one before it
+- **Right, Left, Right, Left:** Enables the display at the top of the screen that is also seen in the "Unlock" menu
+
+## Pause Menu
+- **Up, Left, Up, Right, Down:** Opens the "Unlock" menu
+- **Up, Right, Right, Left:** Runs the `WinCurrentMission` command (self-explanatory)
+- **Up, Down, Left, Up, Down:** Hides or shows the HUD
+- **Up, Up, Down:** Runs the `PersoSPEED` command (speed and position display at the top)
+- **Down, Down, Down, Up, Up, Up:** Turns on the (slightly broken) input display
+- **Up, Left, Down, Right:** Appears to increase your blue energy charge count by 1998
+- **Up, Down, Up, Down:** Refills your laser completely
+
+## "Unlock" Menu
+- **Up, Down, Up, Down:** Changes "False" to "True" and the state of several flags in the level
+
+## Extra Materials/Cheats
+- **Up, Up, Right, Right, Right:** Increases your score by 8000 points
